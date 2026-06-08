@@ -1,8 +1,8 @@
 ---
 name: stop-slop
-description: Remove AI writing patterns from prose. Use when drafting, editing, or reviewing text to eliminate predictable AI tells.
+description: Apply before writing ANY response or prose output. Eliminates AI writing patterns from every message, answer, explanation, or draft.
 metadata:
-  trigger: Writing prose, editing drafts, reviewing content for AI patterns
+  trigger: Before every response, any writing, any text output to the user
   author: Hardik Pandya (https://hvpandya.com)
 ---
 
